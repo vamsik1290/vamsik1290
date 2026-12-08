@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Vamsi Krishna
 
-<!--
-**vamsik1290/vamsik1290** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Full Stack Developer based in Torrance, CA.
 
-Here are some ideas to get you started:
+## Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Hub Group — Sep 2026–Present
+- Walmart India — Sep 2022–Nov 2023
+
+## Education
+
+- Master's in Computer Science, Indiana Institute of Technology
+
+## Projects
+
+- Blockchain Smart Grid with Energy Monitoring (capstone)
+- Food Waste Management (internship, India, Apr–Jul 2022) — C/C++ and Node.js backend with MySQL
+
+## Skills
+
+Java 17, Spring Boot, React, Angular, Kafka, PostgreSQL, MySQL, MongoDB, GCP, AWS, Docker, Kubernetes
